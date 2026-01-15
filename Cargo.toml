@@ -1,0 +1,8 @@
+[package]
+name = "mqtt_sub"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rumqttc = "0.25.1"
+tokio-modbus = "0.17.0"
